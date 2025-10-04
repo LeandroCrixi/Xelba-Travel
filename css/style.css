@@ -394,9 +394,11 @@ img {
 /* Footer */
 .footer{
     display: flex;
+    flex-direction: column;
     background: #2c70ff;
-    height: 100px;
+    height: 100%;
     align-items: center;
+    padding: 10px;
 
     & p{
         flex: 1;
